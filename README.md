@@ -30,10 +30,11 @@ These days that spans full-stack products, distributed systems, applied AI integ
 
 ## Snapshot
 
-- Product engineer in Brisbane, Australia, working across full-stack apps, distributed systems, and applied AI.
-- Led the fleet platform rebuild at Simpro from blank slate to commercial release as **Simtrac 360** (batched SSE over Go, TimescaleDB, and PostGIS for ~1,000 live vehicles in Mapbox/WebGL).
-- Shipped multimodal healthcare AI at Indigo Kite Labs: emotionally responsive voice AI, clinician-approved SDXL and LoRA synthetic radiographs, and on-demand RunPod GPU provisioning.
-- Went from Junior to Software Engineer in nine months at Simpro by shipping through ambiguity and taking on legacy rescues (CRA to Vite, MUI v4 to v6, 800 vulnerabilities down to 8).
+- Based in Brisbane, Australia. Been writing code since I was 13 (started with Lego robots and a Skyrim wiki, then got out of hand).
+- Worked across agencies, enterprise SaaS, and early-stage AI startups, which is a fast way to learn what actually matters when shipping real software.
+- Product-focused by default. I care as much about choosing the right thing to build as building it well.
+- Usually happiest when the brief is fuzzy, the problem is research-heavy, or the system is slightly cursed.
+- AI helps me move faster and tighten feedback loops, but the engineering judgment was there long before the tooling caught up.
 
 ## Selected Builds
 
@@ -69,9 +70,9 @@ Storefront, Stripe payments, automated product sync, real admin tooling, and zer
 
 A lot of the work I am proud of sits behind company walls:
 
-- **Simtrac 360 (Simpro):** Sole technical lead on the fleet platform rebuild, replacing two-minute polling with batched SSE over Go, TimescaleDB, and PostGIS for live vehicle tracking in Mapbox/WebGL.
+- **Simtrac 360 (Simpro):** Sole technical lead on the fleet platform rebuild, replacing two-minute polling with batched SSE over Go, TimescaleDB, and PostGIS for ~1,000 live vehicles in Mapbox/WebGL.
 - **Multimodal Healthcare AI (Indigo Kite Labs):** Emotionally responsive voice AI, clinician-reviewed SDXL and LoRA synthetic medical imaging, and on-demand RTX 4090 provisioning on RunPod so GPUs never sat idle.
-- **Platform Modernisation & DX:** Rescued an aging React platform from CRA to Vite and MUI v4 to v6, built custom Redocly docs search, and shipped AWS/Terraform integrations.
+- **Platform Modernisation & DX:** Moved from Junior to Software Engineer in nine months at Simpro by taking on the awkward work: rescuing an aging React platform from CRA to Vite and MUI v4 to v6 (800 vulnerabilities down to 8), building custom Redocly docs search, and shipping AWS/Terraform integrations.
 
 ## How I Work
 
