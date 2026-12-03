@@ -5,70 +5,84 @@
 <h1 align="center">Jakeb Knowles</h1>
 
 <p align="center">
-  <strong>Code Wrangler @ Simpro | Product-Focused Software Engineer</strong>
+  <strong>Product Engineer · Full-Stack, Distributed Systems &amp; Applied AI</strong>
 </p>
 
 <p align="center">
-  I build and ship products end-to-end, from vague ideas to production reality.
+  Builder of products, systems, and strange ideas.
   <br />
-  Modernising awkward systems, solving ambiguous problems, and building things people actually use.
+  Brisbane-based and product-focused. Best when the problem is ambiguous, research-heavy, or slightly cursed.
 </p>
 
 <p align="center">
   <a href="https://jakebknowles.com">Website</a>
   ·
   <a href="https://www.linkedin.com/in/jakeb-knowles-software-dev/">LinkedIn</a>
+  ·
+  <a href="mailto:jk_web_dev@outlook.com">Email</a>
 </p>
 
 ## Builder At Scale
 
-I like the full shape of the work: understanding the problem, choosing the right thing to build, wiring up the backend, shaping the frontend, and seeing it survive production. At Simpro, that usually means the weird, ambiguous, high-leverage problems that do not come with a neat little blueprint.
+I like the whole problem: figuring out what is actually worth building, choosing the right shape early, wiring up the backend and frontend properly, and staying with it until it survives contact with real users.
 
-Outside of work, I build my own products for the same reason I like the day job: I enjoy turning rough ideas into something real. It keeps the standards honest. If the brief is fuzzy and the system is slightly cursed, I am usually interested.
+These days that spans full-stack products, distributed systems, applied AI integration, and agentic workflows. Outside of client and team work, I build my own tools and products for the same reason: shipping real software keeps the standards honest.
 
 ## Snapshot
 
-- Code Wrangler @ Simpro, building across product, frontend, backend, integrations, docs, and release work.
-- Moved from Junior Software Developer to Software Engineer in under a year by learning fast and shipping through ambiguity.
-- Product-focused by default. I care about building the right thing as much as building it well.
-- AI helps me move faster and tighten feedback loops, but the thinking was there long before the tooling caught up.
+- Product engineer in Brisbane, Australia, working across full-stack apps, distributed systems, and applied AI.
+- Led the fleet platform rebuild at Simpro from blank slate to commercial release as **Simtrac 360** (batched SSE over Go, TimescaleDB, and PostGIS for ~1,000 live vehicles in Mapbox/WebGL).
+- Shipped multimodal healthcare AI at Indigo Kite Labs: emotionally responsive voice AI, clinician-approved SDXL and LoRA synthetic radiographs, and on-demand RunPod GPU provisioning.
+- Went from Junior to Software Engineer in nine months at Simpro by shipping through ambiguity and taking on legacy rescues (CRA to Vite, MUI v4 to v6, 800 vulnerabilities down to 8).
 
-## Currently Building
+## Selected Builds
 
-### Trendsetter
+### GotchaSlop · `Current build`
 
-An AI-powered goal-setting app that turns a conversation into a real plan, timeline, and trackable progress system.
+An automated audit platform that catches security, compliance, and reliability landmines in AI-built SaaS apps and opens regression-tested Fix PRs.
 
-Built with Expo and React Native on top of a Laravel API, OpenAI, SQLite, Zustand, and a test-backed workflow. It is the clearest expression of how I like to build: product-first, full-stack, and fast-moving.
+AdonisJS and Inertia React web app paired with an isolated, Lambda-portable Playwright audit engine, IP-pinning SSRF guard, AU/US compliance checks, and deterministic Fix PRs via the GitHub API.
 
-[App Repo](https://github.com/jakeb-k/trendsetter) · [API Repo](https://github.com/jakeb-k/trendsetter-core)
+**Stack:** TypeScript, AdonisJS, Inertia, React, PostgreSQL, Playwright, AWS Lambda, GitHub API
 
-## Flagship Build
+[Repo](https://github.com/jakeb-k/gotchaslop)
 
-### Picklewear
+### JLib · `Active build`
 
-Full-stack e-commerce rebuild born from a forced rebrand, with a better product and a stronger technical foundation on the other side.
+My personal engineering OS and documentation-driven harness for keeping specialist AI agents structured and verifiable.
 
-Laravel, Inertia, React, MySQL, Stripe, automated Alibaba product sync, and zero-downtime staging deploys through GitHub Actions and Forge. Equal parts storefront, ops tooling, and hard-won product lessons.
+AI coding tools are fast right up until they forget your architecture or grade their own homework. JLib is the local TypeScript runtime I use daily to keep research, planning, coding, and independent review contract-checked with Zod and JSON Schema.
 
-[Repo](https://github.com/jakeb-k/picklewear) · [View](https://picklewear.com.au)
+**Stack:** TypeScript, Node.js, Zod, JSON Schema, Markdown, Git
+
+### Picklewear · `Shipped build`
+
+A full-stack e-commerce rebuild born from a forced rebrand, with a stronger product and a sharper technical foundation on the other side.
+
+Storefront, Stripe payments, automated product sync, real admin tooling, and zero-downtime staging deploys through GitHub Actions and Forge.
+
+**Stack:** Laravel, Inertia, React, MySQL, Stripe, GitHub Actions, DigitalOcean, Forge
+
+[Repo](https://github.com/jakeb-k/picklewear) · [Live site](https://picklewear.com.au)
 
 ## Work That Does Not Live In Public Repos
 
-A lot of the work I am proud of sits behind company walls, so the public version is this: I have built a reputation for taking on the strange projects. The legacy refactors. The tooling rebuilds. The "this does not quite fit anywhere" systems work where architecture choices matter more than brute force.
+A lot of the work I am proud of sits behind company walls:
 
-That has meant modernising brittle platforms, improving developer tooling and documentation, and leading work where the hard part is not writing code, it is making the right call early enough that the whole thing does not drift into nonsense.
+- **Simtrac 360 (Simpro):** Sole technical lead on the fleet platform rebuild, replacing two-minute polling with batched SSE over Go, TimescaleDB, and PostGIS for live vehicle tracking in Mapbox/WebGL.
+- **Multimodal Healthcare AI (Indigo Kite Labs):** Emotionally responsive voice AI, clinician-reviewed SDXL and LoRA synthetic medical imaging, and on-demand RTX 4090 provisioning on RunPod so GPUs never sat idle.
+- **Platform Modernisation & DX:** Rescued an aging React platform from CRA to Vite and MUI v4 to v6, built custom Redocly docs search, and shipped AWS/Terraform integrations.
 
 ## How I Work
 
-- Start with the real problem. Good software dies quickly when it solves the wrong thing beautifully.
-- Own the stack. I am comfortable moving from product conversations to APIs, UI, release work, and the occasional production gremlin hunt.
-- Modernise carefully. I enjoy taking old, awkward systems and dragging them into the present without torching the business.
-- Use AI as leverage, not identity. I build structured workflows and validation loops to move faster, but engineering judgment still does the driving.
-- Keep it human. I like sharp systems, but I also like working with people. Software gets better when the room does.
+- **Start with the real problem.** Good software dies quickly when it solves the wrong thing beautifully.
+- **Own the stack, own the outcome.** Comfortable moving from product conversations to APIs, UI, deployment, and the occasional production gremlin hunt.
+- **Modernise carefully.** Dragging old systems into the present is fun; doing it without breaking trust is the real skill.
+- **Use AI as leverage, not identity.** Backed by contracts, workflows, and review gates so it stays honest. Engineering judgment still does the driving.
+- **Keep it human.** Sharp systems and good people are when the best work happens.
 
 ## Toolkit, Not Personality
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,react,laravel,php,py,nodejs,expo,tailwind,sqlite,postgres,githubactions,linux&theme=dark" alt="Core tools and technologies" />
+  <img src="https://skillicons.dev/icons?i=ts,go,py,react,nodejs,laravel,php,tailwind,postgres,aws,docker,terraform,githubactions,linux&theme=dark" alt="Core tools and technologies" />
 </p>
