@@ -70,9 +70,9 @@ Storefront, Stripe payments, automated product sync, real admin tooling, and zer
 
 A lot of the work I am proud of sits behind company walls:
 
-- **Simtrac 360 (Simpro):** Sole technical lead on the fleet platform rebuild, replacing two-minute polling with batched SSE over Go, TimescaleDB, and PostGIS for ~1,000 live vehicles in Mapbox/WebGL.
+- **Simtrac 360 (Simpro):** Sole technical lead on the fleet platform rebuild, turning it into a modern, scalable product integrated into the main Simpro Premium suite while solving long-standing customer pain points. One of Simpro's biggest releases of the year.
 - **Multimodal Healthcare AI (Indigo Kite Labs):** Emotionally responsive voice AI, clinician-reviewed SDXL and LoRA synthetic medical imaging, and on-demand RTX 4090 provisioning on RunPod so GPUs never sat idle.
-- **Platform Modernisation & DX:** Moved from Junior to Software Engineer in nine months at Simpro by taking on the awkward work: rescuing an aging React platform from CRA to Vite and MUI v4 to v6 (800 vulnerabilities down to 8), building custom Redocly docs search, and shipping AWS/Terraform integrations.
+- **Platform Modernisation, Tooling & Integrations (Simpro):** Moved from Junior to Software Engineer in nine months by taking on a wide mix of awkward work across the business: rescuing an aging React platform from CRA to Vite and MUI v4 to v6 (800 vulnerabilities down to 8), building custom Redocly docs search, shipping AWS/Terraform integrations, and cleaning up the glue systems nobody else wanted to touch.
 
 ## How I Work
 
